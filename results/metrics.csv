@@ -1,0 +1,22 @@
+method,spacecraft,events,found,missed,false_alarms,precision,recall,f1
+z-score baseline,All,104,57,47,974,0.055,0.548,0.1
+z-score baseline,SMAP,68,35,33,851,0.04,0.515,0.073
+z-score baseline,MSL,36,22,14,123,0.152,0.611,0.243
+"LSTM, no pruning",All,104,63,41,40,0.612,0.606,0.609
+"LSTM, no pruning",SMAP,68,43,25,26,0.623,0.632,0.628
+"LSTM, no pruning",MSL,36,20,16,14,0.588,0.556,0.571
+LSTM + pruning,All,104,40,64,11,0.784,0.385,0.516
+LSTM + pruning,SMAP,68,28,40,2,0.933,0.412,0.571
+LSTM + pruning,MSL,36,12,24,9,0.571,0.333,0.421
+LSTM + NASA windows,All,104,66,38,11,0.857,0.635,0.729
+LSTM + NASA windows,SMAP,68,48,20,8,0.857,0.706,0.774
+LSTM + NASA windows,MSL,36,18,18,3,0.857,0.5,0.632
+"Ensemble, no pruning",All,104,59,45,28,0.678,0.567,0.618
+"Ensemble, no pruning",SMAP,68,42,26,15,0.737,0.618,0.672
+"Ensemble, no pruning",MSL,36,17,19,13,0.567,0.472,0.515
+Ensemble + pruning,All,104,42,62,12,0.778,0.404,0.532
+Ensemble + pruning,SMAP,68,29,39,3,0.906,0.426,0.58
+Ensemble + pruning,MSL,36,13,23,9,0.591,0.361,0.448
+Ensemble + NASA windows,All,104,65,39,10,0.867,0.625,0.726
+Ensemble + NASA windows,SMAP,68,47,21,6,0.887,0.691,0.777
+Ensemble + NASA windows,MSL,36,18,18,4,0.818,0.5,0.621

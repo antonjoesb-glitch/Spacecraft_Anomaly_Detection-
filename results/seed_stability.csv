@@ -1,0 +1,10 @@
+detector,seed,found,false_alarms,precision,recall,f1
+no pruning,seed 42,63,40,0.612,0.606,0.609
++ pruning,seed 42,40,11,0.784,0.385,0.516
++ NASA windows,seed 42,66,11,0.857,0.635,0.729
+no pruning,seed 1,59,30,0.663,0.567,0.611
++ pruning,seed 1,44,14,0.759,0.423,0.543
++ NASA windows,seed 1,65,9,0.878,0.625,0.73
+no pruning,seed 2,60,38,0.612,0.577,0.594
++ pruning,seed 2,42,10,0.808,0.404,0.538
++ NASA windows,seed 2,69,12,0.852,0.663,0.746

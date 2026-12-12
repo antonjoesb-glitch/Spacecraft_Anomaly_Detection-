@@ -1,0 +1,729 @@
+method,channel,craft,start,end,kind,found
+z-score baseline,P-1,SMAP,2149,2349,contextual,False
+z-score baseline,P-1,SMAP,3539,3779,contextual,True
+z-score baseline,P-1,SMAP,4536,4844,contextual,True
+"LSTM, no pruning",P-1,SMAP,2149,2349,contextual,True
+"LSTM, no pruning",P-1,SMAP,3539,3779,contextual,False
+"LSTM, no pruning",P-1,SMAP,4536,4844,contextual,False
+LSTM + pruning,P-1,SMAP,2149,2349,contextual,False
+LSTM + pruning,P-1,SMAP,3539,3779,contextual,False
+LSTM + pruning,P-1,SMAP,4536,4844,contextual,False
+LSTM + NASA windows,P-1,SMAP,2149,2349,contextual,False
+LSTM + NASA windows,P-1,SMAP,3539,3779,contextual,False
+LSTM + NASA windows,P-1,SMAP,4536,4844,contextual,False
+"Ensemble, no pruning",P-1,SMAP,2149,2349,contextual,True
+"Ensemble, no pruning",P-1,SMAP,3539,3779,contextual,False
+"Ensemble, no pruning",P-1,SMAP,4536,4844,contextual,False
+Ensemble + pruning,P-1,SMAP,2149,2349,contextual,False
+Ensemble + pruning,P-1,SMAP,3539,3779,contextual,False
+Ensemble + pruning,P-1,SMAP,4536,4844,contextual,False
+Ensemble + NASA windows,P-1,SMAP,2149,2349,contextual,False
+Ensemble + NASA windows,P-1,SMAP,3539,3779,contextual,False
+Ensemble + NASA windows,P-1,SMAP,4536,4844,contextual,False
+z-score baseline,S-1,SMAP,5300,5747,point,False
+"LSTM, no pruning",S-1,SMAP,5300,5747,point,True
+LSTM + pruning,S-1,SMAP,5300,5747,point,True
+LSTM + NASA windows,S-1,SMAP,5300,5747,point,True
+"Ensemble, no pruning",S-1,SMAP,5300,5747,point,True
+Ensemble + pruning,S-1,SMAP,5300,5747,point,True
+Ensemble + NASA windows,S-1,SMAP,5300,5747,point,True
+z-score baseline,E-1,SMAP,5000,5030,contextual,False
+z-score baseline,E-1,SMAP,5610,6086,contextual,False
+"LSTM, no pruning",E-1,SMAP,5000,5030,contextual,False
+"LSTM, no pruning",E-1,SMAP,5610,6086,contextual,True
+LSTM + pruning,E-1,SMAP,5000,5030,contextual,False
+LSTM + pruning,E-1,SMAP,5610,6086,contextual,False
+LSTM + NASA windows,E-1,SMAP,5000,5030,contextual,False
+LSTM + NASA windows,E-1,SMAP,5610,6086,contextual,True
+"Ensemble, no pruning",E-1,SMAP,5000,5030,contextual,False
+"Ensemble, no pruning",E-1,SMAP,5610,6086,contextual,True
+Ensemble + pruning,E-1,SMAP,5000,5030,contextual,False
+Ensemble + pruning,E-1,SMAP,5610,6086,contextual,False
+Ensemble + NASA windows,E-1,SMAP,5000,5030,contextual,True
+Ensemble + NASA windows,E-1,SMAP,5610,6086,contextual,True
+z-score baseline,E-2,SMAP,5598,6995,point,False
+"LSTM, no pruning",E-2,SMAP,5598,6995,point,True
+LSTM + pruning,E-2,SMAP,5598,6995,point,True
+LSTM + NASA windows,E-2,SMAP,5598,6995,point,True
+"Ensemble, no pruning",E-2,SMAP,5598,6995,point,True
+Ensemble + pruning,E-2,SMAP,5598,6995,point,True
+Ensemble + NASA windows,E-2,SMAP,5598,6995,point,True
+z-score baseline,E-3,SMAP,5094,8306,point,False
+"LSTM, no pruning",E-3,SMAP,5094,8306,point,True
+LSTM + pruning,E-3,SMAP,5094,8306,point,True
+LSTM + NASA windows,E-3,SMAP,5094,8306,point,True
+"Ensemble, no pruning",E-3,SMAP,5094,8306,point,True
+Ensemble + pruning,E-3,SMAP,5094,8306,point,True
+Ensemble + NASA windows,E-3,SMAP,5094,8306,point,True
+z-score baseline,E-4,SMAP,5450,8261,point,False
+"LSTM, no pruning",E-4,SMAP,5450,8261,point,True
+LSTM + pruning,E-4,SMAP,5450,8261,point,False
+LSTM + NASA windows,E-4,SMAP,5450,8261,point,True
+"Ensemble, no pruning",E-4,SMAP,5450,8261,point,True
+Ensemble + pruning,E-4,SMAP,5450,8261,point,False
+Ensemble + NASA windows,E-4,SMAP,5450,8261,point,True
+z-score baseline,E-5,SMAP,5600,5920,point,False
+"LSTM, no pruning",E-5,SMAP,5600,5920,point,True
+LSTM + pruning,E-5,SMAP,5600,5920,point,False
+LSTM + NASA windows,E-5,SMAP,5600,5920,point,False
+"Ensemble, no pruning",E-5,SMAP,5600,5920,point,True
+Ensemble + pruning,E-5,SMAP,5600,5920,point,False
+Ensemble + NASA windows,E-5,SMAP,5600,5920,point,False
+z-score baseline,E-6,SMAP,5610,5675,point,True
+"LSTM, no pruning",E-6,SMAP,5610,5675,point,True
+LSTM + pruning,E-6,SMAP,5610,5675,point,True
+LSTM + NASA windows,E-6,SMAP,5610,5675,point,True
+"Ensemble, no pruning",E-6,SMAP,5610,5675,point,True
+Ensemble + pruning,E-6,SMAP,5610,5675,point,True
+Ensemble + NASA windows,E-6,SMAP,5610,5675,point,True
+z-score baseline,E-7,SMAP,5394,5674,point,True
+"LSTM, no pruning",E-7,SMAP,5394,5674,point,True
+LSTM + pruning,E-7,SMAP,5394,5674,point,True
+LSTM + NASA windows,E-7,SMAP,5394,5674,point,True
+"Ensemble, no pruning",E-7,SMAP,5394,5674,point,True
+Ensemble + pruning,E-7,SMAP,5394,5674,point,True
+Ensemble + NASA windows,E-7,SMAP,5394,5674,point,True
+z-score baseline,E-8,SMAP,5400,6022,point,False
+"LSTM, no pruning",E-8,SMAP,5400,6022,point,True
+LSTM + pruning,E-8,SMAP,5400,6022,point,True
+LSTM + NASA windows,E-8,SMAP,5400,6022,point,True
+"Ensemble, no pruning",E-8,SMAP,5400,6022,point,True
+Ensemble + pruning,E-8,SMAP,5400,6022,point,True
+Ensemble + NASA windows,E-8,SMAP,5400,6022,point,True
+z-score baseline,E-9,SMAP,5550,5900,point,False
+"LSTM, no pruning",E-9,SMAP,5550,5900,point,True
+LSTM + pruning,E-9,SMAP,5550,5900,point,False
+LSTM + NASA windows,E-9,SMAP,5550,5900,point,False
+"Ensemble, no pruning",E-9,SMAP,5550,5900,point,True
+Ensemble + pruning,E-9,SMAP,5550,5900,point,False
+Ensemble + NASA windows,E-9,SMAP,5550,5900,point,False
+z-score baseline,E-10,SMAP,5000,5050,contextual,False
+z-score baseline,E-10,SMAP,5601,5871,contextual,False
+"LSTM, no pruning",E-10,SMAP,5000,5050,contextual,False
+"LSTM, no pruning",E-10,SMAP,5601,5871,contextual,True
+LSTM + pruning,E-10,SMAP,5000,5050,contextual,False
+LSTM + pruning,E-10,SMAP,5601,5871,contextual,True
+LSTM + NASA windows,E-10,SMAP,5000,5050,contextual,True
+LSTM + NASA windows,E-10,SMAP,5601,5871,contextual,True
+"Ensemble, no pruning",E-10,SMAP,5000,5050,contextual,False
+"Ensemble, no pruning",E-10,SMAP,5601,5871,contextual,True
+Ensemble + pruning,E-10,SMAP,5000,5050,contextual,False
+Ensemble + pruning,E-10,SMAP,5601,5871,contextual,True
+Ensemble + NASA windows,E-10,SMAP,5000,5050,contextual,True
+Ensemble + NASA windows,E-10,SMAP,5601,5871,contextual,True
+z-score baseline,E-11,SMAP,5000,5050,contextual,False
+z-score baseline,E-11,SMAP,5614,5857,contextual,False
+"LSTM, no pruning",E-11,SMAP,5000,5050,contextual,False
+"LSTM, no pruning",E-11,SMAP,5614,5857,contextual,True
+LSTM + pruning,E-11,SMAP,5000,5050,contextual,False
+LSTM + pruning,E-11,SMAP,5614,5857,contextual,False
+LSTM + NASA windows,E-11,SMAP,5000,5050,contextual,True
+LSTM + NASA windows,E-11,SMAP,5614,5857,contextual,True
+"Ensemble, no pruning",E-11,SMAP,5000,5050,contextual,False
+"Ensemble, no pruning",E-11,SMAP,5614,5857,contextual,True
+Ensemble + pruning,E-11,SMAP,5000,5050,contextual,False
+Ensemble + pruning,E-11,SMAP,5614,5857,contextual,False
+Ensemble + NASA windows,E-11,SMAP,5000,5050,contextual,True
+Ensemble + NASA windows,E-11,SMAP,5614,5857,contextual,True
+z-score baseline,E-12,SMAP,5000,5050,contextual,False
+z-score baseline,E-12,SMAP,5610,6141,contextual,False
+"LSTM, no pruning",E-12,SMAP,5000,5050,contextual,False
+"LSTM, no pruning",E-12,SMAP,5610,6141,contextual,True
+LSTM + pruning,E-12,SMAP,5000,5050,contextual,False
+LSTM + pruning,E-12,SMAP,5610,6141,contextual,False
+LSTM + NASA windows,E-12,SMAP,5000,5050,contextual,True
+LSTM + NASA windows,E-12,SMAP,5610,6141,contextual,True
+"Ensemble, no pruning",E-12,SMAP,5000,5050,contextual,False
+"Ensemble, no pruning",E-12,SMAP,5610,6141,contextual,False
+Ensemble + pruning,E-12,SMAP,5000,5050,contextual,False
+Ensemble + pruning,E-12,SMAP,5610,6141,contextual,False
+Ensemble + NASA windows,E-12,SMAP,5000,5050,contextual,True
+Ensemble + NASA windows,E-12,SMAP,5610,6141,contextual,True
+z-score baseline,E-13,SMAP,5309,5410,contextual,False
+z-score baseline,E-13,SMAP,5600,5640,contextual,False
+z-score baseline,E-13,SMAP,6449,6569,contextual,False
+"LSTM, no pruning",E-13,SMAP,5309,5410,contextual,False
+"LSTM, no pruning",E-13,SMAP,5600,5640,contextual,False
+"LSTM, no pruning",E-13,SMAP,6449,6569,contextual,True
+LSTM + pruning,E-13,SMAP,5309,5410,contextual,False
+LSTM + pruning,E-13,SMAP,5600,5640,contextual,False
+LSTM + pruning,E-13,SMAP,6449,6569,contextual,True
+LSTM + NASA windows,E-13,SMAP,5309,5410,contextual,False
+LSTM + NASA windows,E-13,SMAP,5600,5640,contextual,False
+LSTM + NASA windows,E-13,SMAP,6449,6569,contextual,True
+"Ensemble, no pruning",E-13,SMAP,5309,5410,contextual,False
+"Ensemble, no pruning",E-13,SMAP,5600,5640,contextual,False
+"Ensemble, no pruning",E-13,SMAP,6449,6569,contextual,True
+Ensemble + pruning,E-13,SMAP,5309,5410,contextual,False
+Ensemble + pruning,E-13,SMAP,5600,5640,contextual,False
+Ensemble + pruning,E-13,SMAP,6449,6569,contextual,True
+Ensemble + NASA windows,E-13,SMAP,5309,5410,contextual,False
+Ensemble + NASA windows,E-13,SMAP,5600,5640,contextual,False
+Ensemble + NASA windows,E-13,SMAP,6449,6569,contextual,True
+z-score baseline,A-1,SMAP,4690,4774,point,True
+"LSTM, no pruning",A-1,SMAP,4690,4774,point,True
+LSTM + pruning,A-1,SMAP,4690,4774,point,True
+LSTM + NASA windows,A-1,SMAP,4690,4774,point,False
+"Ensemble, no pruning",A-1,SMAP,4690,4774,point,True
+Ensemble + pruning,A-1,SMAP,4690,4774,point,True
+Ensemble + NASA windows,A-1,SMAP,4690,4774,point,False
+z-score baseline,D-1,SMAP,5250,8508,point,True
+"LSTM, no pruning",D-1,SMAP,5250,8508,point,False
+LSTM + pruning,D-1,SMAP,5250,8508,point,False
+LSTM + NASA windows,D-1,SMAP,5250,8508,point,True
+"Ensemble, no pruning",D-1,SMAP,5250,8508,point,False
+Ensemble + pruning,D-1,SMAP,5250,8508,point,False
+Ensemble + NASA windows,D-1,SMAP,5250,8508,point,True
+z-score baseline,P-2,SMAP,5300,6575,point,True
+"LSTM, no pruning",P-2,SMAP,5300,6575,point,True
+LSTM + pruning,P-2,SMAP,5300,6575,point,False
+LSTM + NASA windows,P-2,SMAP,5300,6575,point,True
+"Ensemble, no pruning",P-2,SMAP,5300,6575,point,True
+Ensemble + pruning,P-2,SMAP,5300,6575,point,False
+Ensemble + NASA windows,P-2,SMAP,5300,6575,point,True
+z-score baseline,P-3,SMAP,5401,6736,point,True
+"LSTM, no pruning",P-3,SMAP,5401,6736,point,True
+LSTM + pruning,P-3,SMAP,5401,6736,point,False
+LSTM + NASA windows,P-3,SMAP,5401,6736,point,True
+"Ensemble, no pruning",P-3,SMAP,5401,6736,point,True
+Ensemble + pruning,P-3,SMAP,5401,6736,point,False
+Ensemble + NASA windows,P-3,SMAP,5401,6736,point,True
+z-score baseline,D-2,SMAP,4319,8536,point,True
+"LSTM, no pruning",D-2,SMAP,4319,8536,point,False
+LSTM + pruning,D-2,SMAP,4319,8536,point,False
+LSTM + NASA windows,D-2,SMAP,4319,8536,point,True
+"Ensemble, no pruning",D-2,SMAP,4319,8536,point,False
+Ensemble + pruning,D-2,SMAP,4319,8536,point,False
+Ensemble + NASA windows,D-2,SMAP,4319,8536,point,True
+z-score baseline,D-3,SMAP,5225,8500,point,True
+"LSTM, no pruning",D-3,SMAP,5225,8500,point,False
+LSTM + pruning,D-3,SMAP,5225,8500,point,False
+LSTM + NASA windows,D-3,SMAP,5225,8500,point,True
+"Ensemble, no pruning",D-3,SMAP,5225,8500,point,False
+Ensemble + pruning,D-3,SMAP,5225,8500,point,False
+Ensemble + NASA windows,D-3,SMAP,5225,8500,point,True
+z-score baseline,D-4,SMAP,5225,8472,point,True
+"LSTM, no pruning",D-4,SMAP,5225,8472,point,True
+LSTM + pruning,D-4,SMAP,5225,8472,point,False
+LSTM + NASA windows,D-4,SMAP,5225,8472,point,True
+"Ensemble, no pruning",D-4,SMAP,5225,8472,point,True
+Ensemble + pruning,D-4,SMAP,5225,8472,point,False
+Ensemble + NASA windows,D-4,SMAP,5225,8472,point,True
+z-score baseline,A-2,SMAP,4450,4560,contextual,False
+"LSTM, no pruning",A-2,SMAP,4450,4560,contextual,True
+LSTM + pruning,A-2,SMAP,4450,4560,contextual,False
+LSTM + NASA windows,A-2,SMAP,4450,4560,contextual,True
+"Ensemble, no pruning",A-2,SMAP,4450,4560,contextual,True
+Ensemble + pruning,A-2,SMAP,4450,4560,contextual,False
+Ensemble + NASA windows,A-2,SMAP,4450,4560,contextual,False
+z-score baseline,A-3,SMAP,4575,4760,contextual,False
+"LSTM, no pruning",A-3,SMAP,4575,4760,contextual,True
+LSTM + pruning,A-3,SMAP,4575,4760,contextual,True
+LSTM + NASA windows,A-3,SMAP,4575,4760,contextual,True
+"Ensemble, no pruning",A-3,SMAP,4575,4760,contextual,True
+Ensemble + pruning,A-3,SMAP,4575,4760,contextual,True
+Ensemble + NASA windows,A-3,SMAP,4575,4760,contextual,True
+z-score baseline,A-4,SMAP,4550,4660,contextual,False
+"LSTM, no pruning",A-4,SMAP,4550,4660,contextual,True
+LSTM + pruning,A-4,SMAP,4550,4660,contextual,True
+LSTM + NASA windows,A-4,SMAP,4550,4660,contextual,True
+"Ensemble, no pruning",A-4,SMAP,4550,4660,contextual,True
+Ensemble + pruning,A-4,SMAP,4550,4660,contextual,True
+Ensemble + NASA windows,A-4,SMAP,4550,4660,contextual,True
+z-score baseline,G-1,SMAP,4770,4890,contextual,False
+"LSTM, no pruning",G-1,SMAP,4770,4890,contextual,False
+LSTM + pruning,G-1,SMAP,4770,4890,contextual,False
+LSTM + NASA windows,G-1,SMAP,4770,4890,contextual,False
+"Ensemble, no pruning",G-1,SMAP,4770,4890,contextual,False
+Ensemble + pruning,G-1,SMAP,4770,4890,contextual,False
+Ensemble + NASA windows,G-1,SMAP,4770,4890,contextual,False
+z-score baseline,G-2,SMAP,4030,4070,point,True
+"LSTM, no pruning",G-2,SMAP,4030,4070,point,True
+LSTM + pruning,G-2,SMAP,4030,4070,point,True
+LSTM + NASA windows,G-2,SMAP,4030,4070,point,False
+"Ensemble, no pruning",G-2,SMAP,4030,4070,point,True
+Ensemble + pruning,G-2,SMAP,4030,4070,point,True
+Ensemble + NASA windows,G-2,SMAP,4030,4070,point,False
+z-score baseline,D-5,SMAP,4800,4850,point,True
+"LSTM, no pruning",D-5,SMAP,4800,4850,point,False
+LSTM + pruning,D-5,SMAP,4800,4850,point,False
+LSTM + NASA windows,D-5,SMAP,4800,4850,point,False
+"Ensemble, no pruning",D-5,SMAP,4800,4850,point,False
+Ensemble + pruning,D-5,SMAP,4800,4850,point,False
+Ensemble + NASA windows,D-5,SMAP,4800,4850,point,False
+z-score baseline,D-6,SMAP,4870,4950,point,False
+"LSTM, no pruning",D-6,SMAP,4870,4950,point,True
+LSTM + pruning,D-6,SMAP,4870,4950,point,True
+LSTM + NASA windows,D-6,SMAP,4870,4950,point,True
+"Ensemble, no pruning",D-6,SMAP,4870,4950,point,True
+Ensemble + pruning,D-6,SMAP,4870,4950,point,True
+Ensemble + NASA windows,D-6,SMAP,4870,4950,point,True
+z-score baseline,D-7,SMAP,4940,7641,point,True
+"LSTM, no pruning",D-7,SMAP,4940,7641,point,True
+LSTM + pruning,D-7,SMAP,4940,7641,point,False
+LSTM + NASA windows,D-7,SMAP,4940,7641,point,True
+"Ensemble, no pruning",D-7,SMAP,4940,7641,point,True
+Ensemble + pruning,D-7,SMAP,4940,7641,point,False
+Ensemble + NASA windows,D-7,SMAP,4940,7641,point,True
+z-score baseline,F-1,SMAP,5392,5492,point,True
+"LSTM, no pruning",F-1,SMAP,5392,5492,point,False
+LSTM + pruning,F-1,SMAP,5392,5492,point,False
+LSTM + NASA windows,F-1,SMAP,5392,5492,point,False
+"Ensemble, no pruning",F-1,SMAP,5392,5492,point,False
+Ensemble + pruning,F-1,SMAP,5392,5492,point,False
+Ensemble + NASA windows,F-1,SMAP,5392,5492,point,False
+z-score baseline,P-4,SMAP,950,1080,point,True
+z-score baseline,P-4,SMAP,2150,2350,point,True
+z-score baseline,P-4,SMAP,4770,4880,point,True
+"LSTM, no pruning",P-4,SMAP,950,1080,point,True
+"LSTM, no pruning",P-4,SMAP,2150,2350,point,True
+"LSTM, no pruning",P-4,SMAP,4770,4880,point,False
+LSTM + pruning,P-4,SMAP,950,1080,point,True
+LSTM + pruning,P-4,SMAP,2150,2350,point,True
+LSTM + pruning,P-4,SMAP,4770,4880,point,False
+LSTM + NASA windows,P-4,SMAP,950,1080,point,True
+LSTM + NASA windows,P-4,SMAP,2150,2350,point,True
+LSTM + NASA windows,P-4,SMAP,4770,4880,point,True
+"Ensemble, no pruning",P-4,SMAP,950,1080,point,True
+"Ensemble, no pruning",P-4,SMAP,2150,2350,point,True
+"Ensemble, no pruning",P-4,SMAP,4770,4880,point,False
+Ensemble + pruning,P-4,SMAP,950,1080,point,True
+Ensemble + pruning,P-4,SMAP,2150,2350,point,True
+Ensemble + pruning,P-4,SMAP,4770,4880,point,False
+Ensemble + NASA windows,P-4,SMAP,950,1080,point,True
+Ensemble + NASA windows,P-4,SMAP,2150,2350,point,True
+Ensemble + NASA windows,P-4,SMAP,4770,4880,point,True
+z-score baseline,G-3,SMAP,4200,4250,point,True
+"LSTM, no pruning",G-3,SMAP,4200,4250,point,True
+LSTM + pruning,G-3,SMAP,4200,4250,point,True
+LSTM + NASA windows,G-3,SMAP,4200,4250,point,True
+"Ensemble, no pruning",G-3,SMAP,4200,4250,point,True
+Ensemble + pruning,G-3,SMAP,4200,4250,point,True
+Ensemble + NASA windows,G-3,SMAP,4200,4250,point,True
+z-score baseline,T-1,SMAP,2399,3898,point,False
+z-score baseline,T-1,SMAP,6550,6585,contextual,False
+"LSTM, no pruning",T-1,SMAP,2399,3898,point,False
+"LSTM, no pruning",T-1,SMAP,6550,6585,contextual,True
+LSTM + pruning,T-1,SMAP,2399,3898,point,False
+LSTM + pruning,T-1,SMAP,6550,6585,contextual,False
+LSTM + NASA windows,T-1,SMAP,2399,3898,point,False
+LSTM + NASA windows,T-1,SMAP,6550,6585,contextual,True
+"Ensemble, no pruning",T-1,SMAP,2399,3898,point,False
+"Ensemble, no pruning",T-1,SMAP,6550,6585,contextual,True
+Ensemble + pruning,T-1,SMAP,2399,3898,point,False
+Ensemble + pruning,T-1,SMAP,6550,6585,contextual,True
+Ensemble + NASA windows,T-1,SMAP,2399,3898,point,False
+Ensemble + NASA windows,T-1,SMAP,6550,6585,contextual,True
+z-score baseline,T-2,SMAP,6840,8624,point,False
+"LSTM, no pruning",T-2,SMAP,6840,8624,point,False
+LSTM + pruning,T-2,SMAP,6840,8624,point,False
+LSTM + NASA windows,T-2,SMAP,6840,8624,point,False
+"Ensemble, no pruning",T-2,SMAP,6840,8624,point,False
+Ensemble + pruning,T-2,SMAP,6840,8624,point,False
+Ensemble + NASA windows,T-2,SMAP,6840,8624,point,False
+z-score baseline,D-8,SMAP,4370,4420,point,True
+"LSTM, no pruning",D-8,SMAP,4370,4420,point,True
+LSTM + pruning,D-8,SMAP,4370,4420,point,True
+LSTM + NASA windows,D-8,SMAP,4370,4420,point,False
+"Ensemble, no pruning",D-8,SMAP,4370,4420,point,True
+Ensemble + pruning,D-8,SMAP,4370,4420,point,True
+Ensemble + NASA windows,D-8,SMAP,4370,4420,point,False
+z-score baseline,D-9,SMAP,6250,7405,point,True
+"LSTM, no pruning",D-9,SMAP,6250,7405,point,True
+LSTM + pruning,D-9,SMAP,6250,7405,point,True
+LSTM + NASA windows,D-9,SMAP,6250,7405,point,True
+"Ensemble, no pruning",D-9,SMAP,6250,7405,point,True
+Ensemble + pruning,D-9,SMAP,6250,7405,point,True
+Ensemble + NASA windows,D-9,SMAP,6250,7405,point,True
+z-score baseline,F-2,SMAP,5669,8625,point,True
+"LSTM, no pruning",F-2,SMAP,5669,8625,point,True
+LSTM + pruning,F-2,SMAP,5669,8625,point,True
+LSTM + NASA windows,F-2,SMAP,5669,8625,point,True
+"Ensemble, no pruning",F-2,SMAP,5669,8625,point,True
+Ensemble + pruning,F-2,SMAP,5669,8625,point,True
+Ensemble + NASA windows,F-2,SMAP,5669,8625,point,True
+z-score baseline,G-4,SMAP,4690,4720,point,True
+"LSTM, no pruning",G-4,SMAP,4690,4720,point,True
+LSTM + pruning,G-4,SMAP,4690,4720,point,True
+LSTM + NASA windows,G-4,SMAP,4690,4720,point,True
+"Ensemble, no pruning",G-4,SMAP,4690,4720,point,True
+Ensemble + pruning,G-4,SMAP,4690,4720,point,True
+Ensemble + NASA windows,G-4,SMAP,4690,4720,point,True
+z-score baseline,T-3,SMAP,2098,2180,point,True
+z-score baseline,T-3,SMAP,5200,5300,point,True
+"LSTM, no pruning",T-3,SMAP,2098,2180,point,True
+"LSTM, no pruning",T-3,SMAP,5200,5300,point,True
+LSTM + pruning,T-3,SMAP,2098,2180,point,True
+LSTM + pruning,T-3,SMAP,5200,5300,point,True
+LSTM + NASA windows,T-3,SMAP,2098,2180,point,False
+LSTM + NASA windows,T-3,SMAP,5200,5300,point,False
+"Ensemble, no pruning",T-3,SMAP,2098,2180,point,True
+"Ensemble, no pruning",T-3,SMAP,5200,5300,point,True
+Ensemble + pruning,T-3,SMAP,2098,2180,point,True
+Ensemble + pruning,T-3,SMAP,5200,5300,point,True
+Ensemble + NASA windows,T-3,SMAP,2098,2180,point,False
+Ensemble + NASA windows,T-3,SMAP,5200,5300,point,False
+z-score baseline,D-11,SMAP,4270,4330,point,False
+"LSTM, no pruning",D-11,SMAP,4270,4330,point,True
+LSTM + pruning,D-11,SMAP,4270,4330,point,True
+LSTM + NASA windows,D-11,SMAP,4270,4330,point,True
+"Ensemble, no pruning",D-11,SMAP,4270,4330,point,True
+Ensemble + pruning,D-11,SMAP,4270,4330,point,True
+Ensemble + NASA windows,D-11,SMAP,4270,4330,point,True
+z-score baseline,D-12,SMAP,5178,7917,point,True
+"LSTM, no pruning",D-12,SMAP,5178,7917,point,True
+LSTM + pruning,D-12,SMAP,5178,7917,point,True
+LSTM + NASA windows,D-12,SMAP,5178,7917,point,True
+"Ensemble, no pruning",D-12,SMAP,5178,7917,point,True
+Ensemble + pruning,D-12,SMAP,5178,7917,point,True
+Ensemble + NASA windows,D-12,SMAP,5178,7917,point,True
+z-score baseline,B-1,SMAP,5060,5130,point,True
+"LSTM, no pruning",B-1,SMAP,5060,5130,point,False
+LSTM + pruning,B-1,SMAP,5060,5130,point,False
+LSTM + NASA windows,B-1,SMAP,5060,5130,point,True
+"Ensemble, no pruning",B-1,SMAP,5060,5130,point,False
+Ensemble + pruning,B-1,SMAP,5060,5130,point,False
+Ensemble + NASA windows,B-1,SMAP,5060,5130,point,True
+z-score baseline,G-6,SMAP,5600,5700,point,False
+"LSTM, no pruning",G-6,SMAP,5600,5700,point,True
+LSTM + pruning,G-6,SMAP,5600,5700,point,True
+LSTM + NASA windows,G-6,SMAP,5600,5700,point,True
+"Ensemble, no pruning",G-6,SMAP,5600,5700,point,True
+Ensemble + pruning,G-6,SMAP,5600,5700,point,True
+Ensemble + NASA windows,G-6,SMAP,5600,5700,point,True
+z-score baseline,G-7,SMAP,3650,3750,contextual,True
+z-score baseline,G-7,SMAP,5050,5100,point,True
+z-score baseline,G-7,SMAP,7560,7675,contextual,True
+"LSTM, no pruning",G-7,SMAP,3650,3750,contextual,False
+"LSTM, no pruning",G-7,SMAP,5050,5100,point,True
+"LSTM, no pruning",G-7,SMAP,7560,7675,contextual,False
+LSTM + pruning,G-7,SMAP,3650,3750,contextual,False
+LSTM + pruning,G-7,SMAP,5050,5100,point,True
+LSTM + pruning,G-7,SMAP,7560,7675,contextual,False
+LSTM + NASA windows,G-7,SMAP,3650,3750,contextual,True
+LSTM + NASA windows,G-7,SMAP,5050,5100,point,True
+LSTM + NASA windows,G-7,SMAP,7560,7675,contextual,True
+"Ensemble, no pruning",G-7,SMAP,3650,3750,contextual,False
+"Ensemble, no pruning",G-7,SMAP,5050,5100,point,True
+"Ensemble, no pruning",G-7,SMAP,7560,7675,contextual,False
+Ensemble + pruning,G-7,SMAP,3650,3750,contextual,False
+Ensemble + pruning,G-7,SMAP,5050,5100,point,True
+Ensemble + pruning,G-7,SMAP,7560,7675,contextual,False
+Ensemble + NASA windows,G-7,SMAP,3650,3750,contextual,True
+Ensemble + NASA windows,G-7,SMAP,5050,5100,point,True
+Ensemble + NASA windows,G-7,SMAP,7560,7675,contextual,True
+z-score baseline,P-7,SMAP,4950,6600,contextual,True
+"LSTM, no pruning",P-7,SMAP,4950,6600,contextual,True
+LSTM + pruning,P-7,SMAP,4950,6600,contextual,False
+LSTM + NASA windows,P-7,SMAP,4950,6600,contextual,True
+"Ensemble, no pruning",P-7,SMAP,4950,6600,contextual,True
+Ensemble + pruning,P-7,SMAP,4950,6600,contextual,False
+Ensemble + NASA windows,P-7,SMAP,4950,6600,contextual,True
+z-score baseline,R-1,SMAP,4510,4590,point,True
+"LSTM, no pruning",R-1,SMAP,4510,4590,point,True
+LSTM + pruning,R-1,SMAP,4510,4590,point,True
+LSTM + NASA windows,R-1,SMAP,4510,4590,point,False
+"Ensemble, no pruning",R-1,SMAP,4510,4590,point,True
+Ensemble + pruning,R-1,SMAP,4510,4590,point,True
+Ensemble + NASA windows,R-1,SMAP,4510,4590,point,False
+z-score baseline,A-5,SMAP,2750,2800,point,True
+"LSTM, no pruning",A-5,SMAP,2750,2800,point,False
+LSTM + pruning,A-5,SMAP,2750,2800,point,False
+LSTM + NASA windows,A-5,SMAP,2750,2800,point,True
+"Ensemble, no pruning",A-5,SMAP,2750,2800,point,False
+Ensemble + pruning,A-5,SMAP,2750,2800,point,False
+Ensemble + NASA windows,A-5,SMAP,2750,2800,point,True
+z-score baseline,A-6,SMAP,1890,1930,point,True
+"LSTM, no pruning",A-6,SMAP,1890,1930,point,True
+LSTM + pruning,A-6,SMAP,1890,1930,point,True
+LSTM + NASA windows,A-6,SMAP,1890,1930,point,True
+"Ensemble, no pruning",A-6,SMAP,1890,1930,point,True
+Ensemble + pruning,A-6,SMAP,1890,1930,point,True
+Ensemble + NASA windows,A-6,SMAP,1890,1930,point,True
+z-score baseline,A-7,SMAP,6200,8600,contextual,False
+"LSTM, no pruning",A-7,SMAP,6200,8600,contextual,True
+LSTM + pruning,A-7,SMAP,6200,8600,contextual,False
+LSTM + NASA windows,A-7,SMAP,6200,8600,contextual,True
+"Ensemble, no pruning",A-7,SMAP,6200,8600,contextual,True
+Ensemble + pruning,A-7,SMAP,6200,8600,contextual,False
+Ensemble + NASA windows,A-7,SMAP,6200,8600,contextual,True
+z-score baseline,D-13,SMAP,5070,5230,point,True
+"LSTM, no pruning",D-13,SMAP,5070,5230,point,False
+LSTM + pruning,D-13,SMAP,5070,5230,point,False
+LSTM + NASA windows,D-13,SMAP,5070,5230,point,True
+"Ensemble, no pruning",D-13,SMAP,5070,5230,point,False
+Ensemble + pruning,D-13,SMAP,5070,5230,point,False
+Ensemble + NASA windows,D-13,SMAP,5070,5230,point,True
+z-score baseline,A-8,SMAP,4569,8374,contextual,False
+"LSTM, no pruning",A-8,SMAP,4569,8374,contextual,False
+LSTM + pruning,A-8,SMAP,4569,8374,contextual,False
+LSTM + NASA windows,A-8,SMAP,4569,8374,contextual,True
+"Ensemble, no pruning",A-8,SMAP,4569,8374,contextual,False
+Ensemble + pruning,A-8,SMAP,4569,8374,contextual,False
+Ensemble + NASA windows,A-8,SMAP,4569,8374,contextual,True
+z-score baseline,A-9,SMAP,4569,8433,contextual,False
+"LSTM, no pruning",A-9,SMAP,4569,8433,contextual,False
+LSTM + pruning,A-9,SMAP,4569,8433,contextual,False
+LSTM + NASA windows,A-9,SMAP,4569,8433,contextual,True
+"Ensemble, no pruning",A-9,SMAP,4569,8433,contextual,False
+Ensemble + pruning,A-9,SMAP,4569,8433,contextual,False
+Ensemble + NASA windows,A-9,SMAP,4569,8433,contextual,False
+z-score baseline,F-3,SMAP,5600,5640,contextual,False
+"LSTM, no pruning",F-3,SMAP,5600,5640,contextual,False
+LSTM + pruning,F-3,SMAP,5600,5640,contextual,False
+LSTM + NASA windows,F-3,SMAP,5600,5640,contextual,False
+"Ensemble, no pruning",F-3,SMAP,5600,5640,contextual,False
+Ensemble + pruning,F-3,SMAP,5600,5640,contextual,False
+Ensemble + NASA windows,F-3,SMAP,5600,5640,contextual,False
+z-score baseline,M-6,MSL,1850,2030,point,True
+"LSTM, no pruning",M-6,MSL,1850,2030,point,True
+LSTM + pruning,M-6,MSL,1850,2030,point,True
+LSTM + NASA windows,M-6,MSL,1850,2030,point,True
+"Ensemble, no pruning",M-6,MSL,1850,2030,point,True
+Ensemble + pruning,M-6,MSL,1850,2030,point,True
+Ensemble + NASA windows,M-6,MSL,1850,2030,point,True
+z-score baseline,M-1,MSL,1110,2250,contextual,False
+"LSTM, no pruning",M-1,MSL,1110,2250,contextual,False
+LSTM + pruning,M-1,MSL,1110,2250,contextual,False
+LSTM + NASA windows,M-1,MSL,1110,2250,contextual,False
+"Ensemble, no pruning",M-1,MSL,1110,2250,contextual,True
+Ensemble + pruning,M-1,MSL,1110,2250,contextual,True
+Ensemble + NASA windows,M-1,MSL,1110,2250,contextual,False
+z-score baseline,M-2,MSL,1110,2250,contextual,True
+"LSTM, no pruning",M-2,MSL,1110,2250,contextual,True
+LSTM + pruning,M-2,MSL,1110,2250,contextual,False
+LSTM + NASA windows,M-2,MSL,1110,2250,contextual,False
+"Ensemble, no pruning",M-2,MSL,1110,2250,contextual,False
+Ensemble + pruning,M-2,MSL,1110,2250,contextual,False
+Ensemble + NASA windows,M-2,MSL,1110,2250,contextual,False
+z-score baseline,S-2,MSL,900,910,point,True
+"LSTM, no pruning",S-2,MSL,900,910,point,True
+LSTM + pruning,S-2,MSL,900,910,point,True
+LSTM + NASA windows,S-2,MSL,900,910,point,True
+"Ensemble, no pruning",S-2,MSL,900,910,point,True
+Ensemble + pruning,S-2,MSL,900,910,point,True
+Ensemble + NASA windows,S-2,MSL,900,910,point,True
+z-score baseline,P-10,MSL,4590,4720,point,True
+"LSTM, no pruning",P-10,MSL,4590,4720,point,False
+LSTM + pruning,P-10,MSL,4590,4720,point,False
+LSTM + NASA windows,P-10,MSL,4590,4720,point,True
+"Ensemble, no pruning",P-10,MSL,4590,4720,point,False
+Ensemble + pruning,P-10,MSL,4590,4720,point,False
+Ensemble + NASA windows,P-10,MSL,4590,4720,point,True
+z-score baseline,T-4,MSL,1172,1240,point,True
+"LSTM, no pruning",T-4,MSL,1172,1240,point,False
+LSTM + pruning,T-4,MSL,1172,1240,point,False
+LSTM + NASA windows,T-4,MSL,1172,1240,point,False
+"Ensemble, no pruning",T-4,MSL,1172,1240,point,False
+Ensemble + pruning,T-4,MSL,1172,1240,point,False
+Ensemble + NASA windows,T-4,MSL,1172,1240,point,True
+z-score baseline,T-5,MSL,1200,1225,point,True
+"LSTM, no pruning",T-5,MSL,1200,1225,point,True
+LSTM + pruning,T-5,MSL,1200,1225,point,True
+LSTM + NASA windows,T-5,MSL,1200,1225,point,True
+"Ensemble, no pruning",T-5,MSL,1200,1225,point,True
+Ensemble + pruning,T-5,MSL,1200,1225,point,True
+Ensemble + NASA windows,T-5,MSL,1200,1225,point,True
+z-score baseline,F-7,MSL,1250,1450,contextual,False
+z-score baseline,F-7,MSL,2670,2790,contextual,False
+z-score baseline,F-7,MSL,3325,3425,contextual,False
+"LSTM, no pruning",F-7,MSL,1250,1450,contextual,True
+"LSTM, no pruning",F-7,MSL,2670,2790,contextual,True
+"LSTM, no pruning",F-7,MSL,3325,3425,contextual,True
+LSTM + pruning,F-7,MSL,1250,1450,contextual,False
+LSTM + pruning,F-7,MSL,2670,2790,contextual,False
+LSTM + pruning,F-7,MSL,3325,3425,contextual,False
+LSTM + NASA windows,F-7,MSL,1250,1450,contextual,True
+LSTM + NASA windows,F-7,MSL,2670,2790,contextual,True
+LSTM + NASA windows,F-7,MSL,3325,3425,contextual,False
+"Ensemble, no pruning",F-7,MSL,1250,1450,contextual,False
+"Ensemble, no pruning",F-7,MSL,2670,2790,contextual,False
+"Ensemble, no pruning",F-7,MSL,3325,3425,contextual,False
+Ensemble + pruning,F-7,MSL,1250,1450,contextual,False
+Ensemble + pruning,F-7,MSL,2670,2790,contextual,False
+Ensemble + pruning,F-7,MSL,3325,3425,contextual,False
+Ensemble + NASA windows,F-7,MSL,1250,1450,contextual,True
+Ensemble + NASA windows,F-7,MSL,2670,2790,contextual,True
+Ensemble + NASA windows,F-7,MSL,3325,3425,contextual,False
+z-score baseline,M-3,MSL,1250,1500,contextual,False
+"LSTM, no pruning",M-3,MSL,1250,1500,contextual,True
+LSTM + pruning,M-3,MSL,1250,1500,contextual,False
+LSTM + NASA windows,M-3,MSL,1250,1500,contextual,False
+"Ensemble, no pruning",M-3,MSL,1250,1500,contextual,True
+Ensemble + pruning,M-3,MSL,1250,1500,contextual,False
+Ensemble + NASA windows,M-3,MSL,1250,1500,contextual,False
+z-score baseline,M-4,MSL,1250,1500,contextual,False
+"LSTM, no pruning",M-4,MSL,1250,1500,contextual,False
+LSTM + pruning,M-4,MSL,1250,1500,contextual,False
+LSTM + NASA windows,M-4,MSL,1250,1500,contextual,False
+"Ensemble, no pruning",M-4,MSL,1250,1500,contextual,False
+Ensemble + pruning,M-4,MSL,1250,1500,contextual,False
+Ensemble + NASA windows,M-4,MSL,1250,1500,contextual,False
+z-score baseline,M-5,MSL,1250,1550,contextual,False
+"LSTM, no pruning",M-5,MSL,1250,1550,contextual,True
+LSTM + pruning,M-5,MSL,1250,1550,contextual,True
+LSTM + NASA windows,M-5,MSL,1250,1550,contextual,False
+"Ensemble, no pruning",M-5,MSL,1250,1550,contextual,True
+Ensemble + pruning,M-5,MSL,1250,1550,contextual,True
+Ensemble + NASA windows,M-5,MSL,1250,1550,contextual,False
+z-score baseline,P-15,MSL,1390,1410,point,True
+"LSTM, no pruning",P-15,MSL,1390,1410,point,False
+LSTM + pruning,P-15,MSL,1390,1410,point,False
+LSTM + NASA windows,P-15,MSL,1390,1410,point,False
+"Ensemble, no pruning",P-15,MSL,1390,1410,point,False
+Ensemble + pruning,P-15,MSL,1390,1410,point,False
+Ensemble + NASA windows,P-15,MSL,1390,1410,point,False
+z-score baseline,C-1,MSL,550,750,point,False
+z-score baseline,C-1,MSL,2100,2210,contextual,False
+"LSTM, no pruning",C-1,MSL,550,750,point,True
+"LSTM, no pruning",C-1,MSL,2100,2210,contextual,False
+LSTM + pruning,C-1,MSL,550,750,point,True
+LSTM + pruning,C-1,MSL,2100,2210,contextual,False
+LSTM + NASA windows,C-1,MSL,550,750,point,True
+LSTM + NASA windows,C-1,MSL,2100,2210,contextual,False
+"Ensemble, no pruning",C-1,MSL,550,750,point,True
+"Ensemble, no pruning",C-1,MSL,2100,2210,contextual,False
+Ensemble + pruning,C-1,MSL,550,750,point,True
+Ensemble + pruning,C-1,MSL,2100,2210,contextual,False
+Ensemble + NASA windows,C-1,MSL,550,750,point,True
+Ensemble + NASA windows,C-1,MSL,2100,2210,contextual,False
+z-score baseline,C-2,MSL,290,390,point,True
+z-score baseline,C-2,MSL,1540,1575,contextual,True
+"LSTM, no pruning",C-2,MSL,290,390,point,False
+"LSTM, no pruning",C-2,MSL,1540,1575,contextual,False
+LSTM + pruning,C-2,MSL,290,390,point,False
+LSTM + pruning,C-2,MSL,1540,1575,contextual,False
+LSTM + NASA windows,C-2,MSL,290,390,point,False
+LSTM + NASA windows,C-2,MSL,1540,1575,contextual,False
+"Ensemble, no pruning",C-2,MSL,290,390,point,False
+"Ensemble, no pruning",C-2,MSL,1540,1575,contextual,False
+Ensemble + pruning,C-2,MSL,290,390,point,False
+Ensemble + pruning,C-2,MSL,1540,1575,contextual,False
+Ensemble + NASA windows,C-2,MSL,290,390,point,False
+Ensemble + NASA windows,C-2,MSL,1540,1575,contextual,False
+z-score baseline,T-12,MSL,630,750,contextual,False
+"LSTM, no pruning",T-12,MSL,630,750,contextual,True
+LSTM + pruning,T-12,MSL,630,750,contextual,True
+LSTM + NASA windows,T-12,MSL,630,750,contextual,True
+"Ensemble, no pruning",T-12,MSL,630,750,contextual,True
+Ensemble + pruning,T-12,MSL,630,750,contextual,False
+Ensemble + NASA windows,T-12,MSL,630,750,contextual,True
+z-score baseline,T-13,MSL,690,790,contextual,False
+z-score baseline,T-13,MSL,1900,2050,contextual,False
+"LSTM, no pruning",T-13,MSL,690,790,contextual,False
+"LSTM, no pruning",T-13,MSL,1900,2050,contextual,False
+LSTM + pruning,T-13,MSL,690,790,contextual,False
+LSTM + pruning,T-13,MSL,1900,2050,contextual,False
+LSTM + NASA windows,T-13,MSL,690,790,contextual,False
+LSTM + NASA windows,T-13,MSL,1900,2050,contextual,False
+"Ensemble, no pruning",T-13,MSL,690,790,contextual,False
+"Ensemble, no pruning",T-13,MSL,1900,2050,contextual,False
+Ensemble + pruning,T-13,MSL,690,790,contextual,False
+Ensemble + pruning,T-13,MSL,1900,2050,contextual,False
+Ensemble + NASA windows,T-13,MSL,690,790,contextual,False
+Ensemble + NASA windows,T-13,MSL,1900,2050,contextual,False
+z-score baseline,F-4,MSL,2700,2770,point,True
+"LSTM, no pruning",F-4,MSL,2700,2770,point,False
+LSTM + pruning,F-4,MSL,2700,2770,point,False
+LSTM + NASA windows,F-4,MSL,2700,2770,point,False
+"Ensemble, no pruning",F-4,MSL,2700,2770,point,False
+Ensemble + pruning,F-4,MSL,2700,2770,point,False
+Ensemble + NASA windows,F-4,MSL,2700,2770,point,False
+z-score baseline,F-5,MSL,3550,3700,point,True
+"LSTM, no pruning",F-5,MSL,3550,3700,point,True
+LSTM + pruning,F-5,MSL,3550,3700,point,True
+LSTM + NASA windows,F-5,MSL,3550,3700,point,True
+"Ensemble, no pruning",F-5,MSL,3550,3700,point,True
+Ensemble + pruning,F-5,MSL,3550,3700,point,True
+Ensemble + NASA windows,F-5,MSL,3550,3700,point,True
+z-score baseline,D-14,MSL,1630,1650,point,True
+z-score baseline,D-14,MSL,1800,2000,point,True
+"LSTM, no pruning",D-14,MSL,1630,1650,point,False
+"LSTM, no pruning",D-14,MSL,1800,2000,point,True
+LSTM + pruning,D-14,MSL,1630,1650,point,False
+LSTM + pruning,D-14,MSL,1800,2000,point,True
+LSTM + NASA windows,D-14,MSL,1630,1650,point,False
+LSTM + NASA windows,D-14,MSL,1800,2000,point,True
+"Ensemble, no pruning",D-14,MSL,1630,1650,point,False
+"Ensemble, no pruning",D-14,MSL,1800,2000,point,True
+Ensemble + pruning,D-14,MSL,1630,1650,point,False
+Ensemble + pruning,D-14,MSL,1800,2000,point,True
+Ensemble + NASA windows,D-14,MSL,1630,1650,point,False
+Ensemble + NASA windows,D-14,MSL,1800,2000,point,True
+z-score baseline,T-9,MSL,780,810,point,True
+z-score baseline,T-9,MSL,890,970,point,True
+"LSTM, no pruning",T-9,MSL,780,810,point,False
+"LSTM, no pruning",T-9,MSL,890,970,point,True
+LSTM + pruning,T-9,MSL,780,810,point,False
+LSTM + pruning,T-9,MSL,890,970,point,True
+LSTM + NASA windows,T-9,MSL,780,810,point,False
+LSTM + NASA windows,T-9,MSL,890,970,point,False
+"Ensemble, no pruning",T-9,MSL,780,810,point,False
+"Ensemble, no pruning",T-9,MSL,890,970,point,True
+Ensemble + pruning,T-9,MSL,780,810,point,False
+Ensemble + pruning,T-9,MSL,890,970,point,True
+Ensemble + NASA windows,T-9,MSL,780,810,point,False
+Ensemble + NASA windows,T-9,MSL,890,970,point,False
+z-score baseline,P-14,MSL,4575,4755,point,True
+"LSTM, no pruning",P-14,MSL,4575,4755,point,False
+LSTM + pruning,P-14,MSL,4575,4755,point,False
+LSTM + NASA windows,P-14,MSL,4575,4755,point,True
+"Ensemble, no pruning",P-14,MSL,4575,4755,point,False
+Ensemble + pruning,P-14,MSL,4575,4755,point,False
+Ensemble + NASA windows,P-14,MSL,4575,4755,point,True
+z-score baseline,T-8,MSL,870,930,contextual,True
+z-score baseline,T-8,MSL,1330,1370,contextual,True
+"LSTM, no pruning",T-8,MSL,870,930,contextual,True
+"LSTM, no pruning",T-8,MSL,1330,1370,contextual,False
+LSTM + pruning,T-8,MSL,870,930,contextual,False
+LSTM + pruning,T-8,MSL,1330,1370,contextual,False
+LSTM + NASA windows,T-8,MSL,870,930,contextual,True
+LSTM + NASA windows,T-8,MSL,1330,1370,contextual,True
+"Ensemble, no pruning",T-8,MSL,870,930,contextual,True
+"Ensemble, no pruning",T-8,MSL,1330,1370,contextual,False
+Ensemble + pruning,T-8,MSL,870,930,contextual,True
+Ensemble + pruning,T-8,MSL,1330,1370,contextual,False
+Ensemble + NASA windows,T-8,MSL,870,930,contextual,True
+Ensemble + NASA windows,T-8,MSL,1330,1370,contextual,True
+z-score baseline,P-11,MSL,1238,1344,point,True
+z-score baseline,P-11,MSL,1778,1898,point,True
+"LSTM, no pruning",P-11,MSL,1238,1344,point,False
+"LSTM, no pruning",P-11,MSL,1778,1898,point,True
+LSTM + pruning,P-11,MSL,1238,1344,point,False
+LSTM + pruning,P-11,MSL,1778,1898,point,True
+LSTM + NASA windows,P-11,MSL,1238,1344,point,True
+LSTM + NASA windows,P-11,MSL,1778,1898,point,True
+"Ensemble, no pruning",P-11,MSL,1238,1344,point,False
+"Ensemble, no pruning",P-11,MSL,1778,1898,point,True
+Ensemble + pruning,P-11,MSL,1238,1344,point,False
+Ensemble + pruning,P-11,MSL,1778,1898,point,True
+Ensemble + NASA windows,P-11,MSL,1238,1344,point,True
+Ensemble + NASA windows,P-11,MSL,1778,1898,point,True
+z-score baseline,D-15,MSL,1500,2140,point,False
+"LSTM, no pruning",D-15,MSL,1500,2140,point,True
+LSTM + pruning,D-15,MSL,1500,2140,point,False
+LSTM + NASA windows,D-15,MSL,1500,2140,point,False
+"Ensemble, no pruning",D-15,MSL,1500,2140,point,True
+Ensemble + pruning,D-15,MSL,1500,2140,point,False
+Ensemble + NASA windows,D-15,MSL,1500,2140,point,False
+z-score baseline,D-16,MSL,600,1250,contextual,False
+"LSTM, no pruning",D-16,MSL,600,1250,contextual,True
+LSTM + pruning,D-16,MSL,600,1250,contextual,True
+LSTM + NASA windows,D-16,MSL,600,1250,contextual,True
+"Ensemble, no pruning",D-16,MSL,600,1250,contextual,True
+Ensemble + pruning,D-16,MSL,600,1250,contextual,True
+Ensemble + NASA windows,D-16,MSL,600,1250,contextual,True
+z-score baseline,M-7,MSL,940,1040,point,True
+"LSTM, no pruning",M-7,MSL,940,1040,point,True
+LSTM + pruning,M-7,MSL,940,1040,point,True
+LSTM + NASA windows,M-7,MSL,940,1040,point,True
+"Ensemble, no pruning",M-7,MSL,940,1040,point,True
+Ensemble + pruning,M-7,MSL,940,1040,point,True
+Ensemble + NASA windows,M-7,MSL,940,1040,point,True
+z-score baseline,F-8,MSL,1950,2486,contextual,True
+"LSTM, no pruning",F-8,MSL,1950,2486,contextual,True
+LSTM + pruning,F-8,MSL,1950,2486,contextual,False
+LSTM + NASA windows,F-8,MSL,1950,2486,contextual,True
+"Ensemble, no pruning",F-8,MSL,1950,2486,contextual,True
+Ensemble + pruning,F-8,MSL,1950,2486,contextual,False
+Ensemble + NASA windows,F-8,MSL,1950,2486,contextual,False

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Secrets: never commit API keys
+.env
+.streamlit/secrets.toml
+.streamlit/alert_topic.txt
+
+# Local-only folders made by the tools
+deploy_bundle/
+backup_images/
+_backup_before_features/
+
+# Full Kaggle dataset: only the small column-0 copies in data/raw/data/data are committed
+data/raw/data/data/*/*.zip
+data/raw/*.zip
+data/raw/2018-*/
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,15 @@
+method,kind,sum,count,mean
+z-score baseline,contextual,10,43,0.233
+"LSTM, no pruning",contextual,22,43,0.512
+LSTM + pruning,contextual,7,43,0.163
+LSTM + NASA windows,contextual,25,43,0.581
+"Ensemble, no pruning",contextual,18,43,0.419
+Ensemble + pruning,contextual,9,43,0.209
+Ensemble + NASA windows,contextual,23,43,0.535
+z-score baseline,point,47,61,0.77
+"LSTM, no pruning",point,41,61,0.672
+LSTM + pruning,point,33,61,0.541
+LSTM + NASA windows,point,41,61,0.672
+"Ensemble, no pruning",point,41,61,0.672
+Ensemble + pruning,point,33,61,0.541
+Ensemble + NASA windows,point,42,61,0.689
